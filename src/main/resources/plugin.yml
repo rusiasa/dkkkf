@@ -1,0 +1,23 @@
+name: MyEconomy
+version: 1.0.0
+main: me.example.myeconomy.MyEconomy
+api-version: 1.16
+author: Example
+description: Simple economy plugin for Paper 1.16.5
+
+commands:
+  money:
+    description: Показывает баланс
+    usage: /money [игрок]
+  pay:
+    description: Передать деньги игроку
+    usage: /pay <игрок> <сумма>
+  eco:
+    description: Управление экономикой
+    usage: /eco <give|take|set|reset> <игрок> [сумма]
+    permission: myeconomy.admin
+
+permissions:
+  myeconomy.admin:
+    description: Управление балансами игроков
+    default: op
